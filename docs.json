@@ -1,0 +1,16 @@
+{
+  "$schema": "https://docs.page/schema.json",
+  "name": "官方入口与第三方网页对话",
+  "description": "说明如何在注册或付款前，用浏览器地址栏和通常无需登录就能看到的公开信息，区分 OpenAI 官方 ChatGPT 入口与独立运营的第三方网页对话服务。",
+  "sidebar": [
+    {
+      "group": "指南",
+      "pages": [
+        {
+          "title": "付款前先核对入口",
+          "href": "/"
+        }
+      ]
+    }
+  ]
+}
